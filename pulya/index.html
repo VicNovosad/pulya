@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пуля для преферанса</title>
+<meta name="claude:search" content="Запись пули в преферансе на планшете вместо листа бумаги. Отмечаете, кто играл, контракт, вистующих и взятки, а пуля, гора и висты записываются сами; есть мизер, распасы, история раздач и итоговый расчёт в вистах. Выглядит как тетрадный лист в клетку с расчерченной пулей и панелью крупных кнопок. Конвенции Сочи, Ленинград и Ростов, на троих или четверых. Preferans score sheet, pulya, счёт преферанса.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Пуля">
+<meta name="theme-color" content="#e6eae4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1019" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">Пуля</span>
+      <span class="brand-meta" id="meta"></span>
+    </div>
+    <nav class="tools" aria-label="Действия">
+      <button type="button" class="tool" data-action="open-history">История <span class="count" id="hist-count">0</span></button>
+      <button type="button" class="tool" data-action="open-settle">Расчёт</button>
+      <button type="button" class="tool" data-action="open-settings">Правила</button>
+      <button type="button" class="tool" data-action="open-new">Новая пуля</button>
+      <claude-share></claude-share>
+    </nav>
+  </header>
+  <main class="stage">
+    <section class="sheet-wrap" aria-label="Лист с пулей"><div id="sheet"></div></section>
+    <section class="entry" id="entry" aria-label="Запись раздачи"></section>
+  </main>
+</div>
+<div id="dialog-root"></div>
+<div id="toast-root" aria-live="polite"></div>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
